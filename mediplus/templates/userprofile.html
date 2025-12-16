@@ -1,0 +1,19 @@
+{% load static %}
+{% include 'header.html' %}
+
+<div class="container">
+    <h1>My Profile</h1>
+    <br><br>
+    <div class="card" style="width: 18rem;">
+        <img src="../media/{{result.userphoto}}" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Name:{{result.username}}</h5>
+          <p class="card-text">Email:{{result.useremail}}</p>
+          <p class="card-text">phone:{{result.userphone}}</p>
+          <p class="card-text">password:{{result.userpassword}}</p>
+          <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+        </div>
+      </div>
+</div>
+<br><br>
+{% include 'footer.html' %}

@@ -1,0 +1,19 @@
+{% load static %}
+{% include 'header.html' %}
+<div class="container">
+    <h1>All Appointments</h1>
+    {% for i in result %}
+    <div class="card" style="width: 18rem;">
+  <div class="card-body">
+    <h5 class="card-title">Name:{{i.patientname}}</h5>
+    <h6 class="card-subtitle mb-2 text-body-secondary">Email:{{i.patientemail}}</h6>
+    <h6 class="card-subtitle mb-2 text-body-secondary">Phone:{{i.patientphone}}</h6>
+    <h6 class="card-subtitle mb-2 text-body-secondary">Doctor's Name:{{i.patientdoctor}}</h6>
+   
+  </div>
+ </div>
+  {% endfor %}
+</div>
+
+
+{% include 'footer.html' %}
